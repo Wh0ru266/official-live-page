@@ -1,0 +1,290 @@
+[
+  {
+    "id": "q1",
+    "question": "直播时你更自然的表达方式是？",
+    "options": [
+      {
+        "label": "按逻辑介绍政策、产业、数据",
+        "value": "report"
+      },
+      {
+        "label": "喜欢用轻松、幽默、接地气的话",
+        "value": "humor"
+      },
+      {
+        "label": "愿意讲清楚产品知识、工艺和吃法",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q2",
+    "question": "你最希望观众记住你什么？",
+    "options": [
+      {
+        "label": "可靠、正式、有政府背书",
+        "value": "report"
+      },
+      {
+        "label": "亲切、有趣、愿意为农产品拼一把",
+        "value": "humor"
+      },
+      {
+        "label": "专业、懂产品、讲得明白",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q3",
+    "question": "面对陌生农产品，你会优先讲什么？",
+    "options": [
+      {
+        "label": "产地规模、认证标准、质量保障",
+        "value": "report"
+      },
+      {
+        "label": "好吃好玩、有梗有记忆点",
+        "value": "humor"
+      },
+      {
+        "label": "功效特点、加工流程、适用场景",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q4",
+    "question": "你最担心直播出现什么问题？",
+    "options": [
+      {
+        "label": "说得太随意，影响官方形象",
+        "value": "report"
+      },
+      {
+        "label": "气氛不够热，观众留不住",
+        "value": "humor"
+      },
+      {
+        "label": "讲得不够专业，用户不信任",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q5",
+    "question": "如果直播间突然冷场，你会怎么处理？",
+    "options": [
+      {
+        "label": "补充产品资质、产地数据和政策背景",
+        "value": "report"
+      },
+      {
+        "label": "用玩笑、自嘲或方言活跃气氛",
+        "value": "humor"
+      },
+      {
+        "label": "抛出一个实用问题，引导观众提问",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q6",
+    "question": "介绍产品价格时，你更倾向于怎么说？",
+    "options": [
+      {
+        "label": "说明定价依据、产业成本和助农收益",
+        "value": "report"
+      },
+      {
+        "label": "强调限时优惠、福利感和热闹氛围",
+        "value": "humor"
+      },
+      {
+        "label": "解释规格、品质差异和适用人群",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q7",
+    "question": "你觉得官员直播最重要的底线是？",
+    "options": [
+      {
+        "label": "信息真实、表达规范、政府形象稳定",
+        "value": "report"
+      },
+      {
+        "label": "亲近群众、放下架子、真诚助农",
+        "value": "humor"
+      },
+      {
+        "label": "讲得准确、解释清楚、不误导消费者",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q8",
+    "question": "你更适合哪种直播场景？",
+    "options": [
+      {
+        "label": "产业园、发布会、展销会、官方直播间",
+        "value": "report"
+      },
+      {
+        "label": "田间地头、集市街道、节庆活动现场",
+        "value": "humor"
+      },
+      {
+        "label": "加工车间、种植基地、产品展示台",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q9",
+    "question": "如果要加入地域文化，你会选择？",
+    "options": [
+      {
+        "label": "介绍地方产业政策、品牌认证和发展规划",
+        "value": "report"
+      },
+      {
+        "label": "使用方言、民俗梗、地方称呼拉近距离",
+        "value": "humor"
+      },
+      {
+        "label": "讲产品历史、古籍记载、民间谚语和工艺",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q10",
+    "question": "面对观众质疑“是不是作秀”，你会怎么回应？",
+    "options": [
+      {
+        "label": "说明政府助农机制、质量监管和收益流向",
+        "value": "report"
+      },
+      {
+        "label": "先幽默化解，再表达为农产品引流的初心",
+        "value": "humor"
+      },
+      {
+        "label": "展示基地、流程和产品证据，让事实说话",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q11",
+    "question": "你的语言节奏更接近哪一种？",
+    "options": [
+      {
+        "label": "平稳庄重，层次清楚，类似工作说明",
+        "value": "report"
+      },
+      {
+        "label": "起伏明显，情绪饱满，强调互动反馈",
+        "value": "humor"
+      },
+      {
+        "label": "耐心解释，语速适中，重点处放慢",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q12",
+    "question": "直播中你最想强化哪种信任？",
+    "options": [
+      {
+        "label": "制度信任：官方推荐、标准监管、质量兜底",
+        "value": "report"
+      },
+      {
+        "label": "情感信任：真诚、热情、有亲和力",
+        "value": "humor"
+      },
+      {
+        "label": "专业信任：懂产品、懂工艺、懂使用方法",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q13",
+    "question": "你更常使用哪类修辞？",
+    "options": [
+      {
+        "label": "排比、对偶、数据列举",
+        "value": "report"
+      },
+      {
+        "label": "夸张、比喻、谐音梗、反复",
+        "value": "humor"
+      },
+      {
+        "label": "引用、对比、摹状描写",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q14",
+    "question": "你希望直播后的效果更偏向？",
+    "options": [
+      {
+        "label": "提升政府公信力和地方品牌可信度",
+        "value": "report"
+      },
+      {
+        "label": "获得传播热度和短视频二次扩散",
+        "value": "humor"
+      },
+      {
+        "label": "提升产品价值感和用户复购意愿",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q15",
+    "question": "如果只能准备一份直播材料，你会准备？",
+    "options": [
+      {
+        "label": "产业数据、认证文件、政策支持清单",
+        "value": "report"
+      },
+      {
+        "label": "互动话题、方言梗、道具和短视频脚本",
+        "value": "humor"
+      },
+      {
+        "label": "产品知识卡、工艺流程图、常见问题答案",
+        "value": "knowledge"
+      }
+    ]
+  },
+  {
+    "id": "q16",
+    "question": "你认为自己最需要提升的是？",
+    "options": [
+      {
+        "label": "把正式话语讲得更通俗",
+        "value": "report"
+      },
+      {
+        "label": "把活跃氛围和产品卖点衔接起来",
+        "value": "humor"
+      },
+      {
+        "label": "把专业知识转化成购买理由",
+        "value": "knowledge"
+      }
+    ]
+  }
+]
